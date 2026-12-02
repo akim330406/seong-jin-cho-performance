@@ -16,7 +16,7 @@ An interactive Tableau dashboard of 10 years of pianist Seong-Jin Cho's performa
 - **Tableau**: interactive dashboards
 
 ## SQL Script
-`performances.sql` includes:
+`SJC performances.sql` includes:
 - [Cleaning and standardizing fields, e.g., city/country names and dates]
 - [Joining performance records with repertoire/composer tables]
 - [Aggregations, e.g., performances by country, by year, most-performed works]
